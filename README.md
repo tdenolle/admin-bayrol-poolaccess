@@ -40,3 +40,12 @@ npm run build
 ```
 
 Les fichiers générés dans `dist/` peuvent être servis par n'importe quel serveur web statique (nginx, etc.).
+
+## Deploiement 
+Aller en ssh sur le serveur de déploiement, taper la commande suivante
+
+```bash
+gh run --repo tdenolle/admin-bayrol-poolaccess download
+```
+
+et selectionner l'artifact dist.
